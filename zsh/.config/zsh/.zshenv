@@ -12,6 +12,8 @@ export XDG_DATA_HOME="$HOME/.local/share"
 
 export EDITOR="nvim"
 
+export DO_NOT_TRACK=1
+
 # export BROWSER=
 
 # Put user managed bin first
