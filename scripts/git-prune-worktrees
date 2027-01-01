@@ -132,7 +132,9 @@ def main() -> int:
 
         if not args.preserve_branches:
             ret |= subprocess.run(
-                op + [wt.branch_ref.split('/')[-1] for wt in victims],
+                op + [
+                    wt.branch_ref.removeprefix('refs/heads/') for wt in victims
+                ],
             ).returncode
 
         if ret != 0:
